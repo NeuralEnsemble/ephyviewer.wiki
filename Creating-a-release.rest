@@ -38,21 +38,15 @@ Releasing to PyPI
 
 #. If the docs are OK, tag the PR merge commit with the release number and push the tag to GitHub.
 
-#. Mark the new release as an active version on Read the Docs so that an archive of the docs for the current version is available in the future even after later releases (this may be done automatically):
+#. If all is well, upload to the official PyPI server **(THIS CANNOT BE UNDONE OR OVERWRITTEN)**::
 
-   https://readthedocs.org/projects/ephyviewer/versions/
-
-#. If all is well, rebuild the package (to get post-merge ``git_revision``) and upload to the official PyPI server **(THIS CANNOT BE UNDONE OR OVERWRITTEN)**::
-
-       rm -rf build dist ephyviewer.egg-info
-       python setup.py sdist bdist_wheel
        twine upload dist/*
 
 #. Verify the official release looks OK:
 
    https://pypi.org/project/ephyviewer/
 
-#. In ``setup.py``, set ``IS_RELEASED = False`` and increment the version number to the next minor release.
+#. In ``version.py``, increment the version number to the next minor release and append ".dev".
 
 #. Commit these changes directly to master with the message "After release" and push to GitHub.
 
