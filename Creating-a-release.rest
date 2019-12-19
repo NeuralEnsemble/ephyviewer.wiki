@@ -9,7 +9,7 @@ Releasing to PyPI
 
 #. In the docs, add a change log entry referencing each notable PR and issue (remember to add a link from ``releasenotes.rst``!)
 
-#. In ``setup.py``, set ``IS_RELEASED = True`` and set the new version number.
+#. In ``version.py``, set the new version number, making sure that you remove the ".dev".
 
 #. Commit these changes to the branch with the message "Prepare release X.X.X", push the branch to GitHub, and open a pull request.
 
