@@ -3,7 +3,7 @@ Releasing to PyPI
 
 #. Gather closed issues and pull requests related to the release into a GitHub milestone:
 
-   https://github.com/jpgill86/neurotic/milestones
+   https://github.com/NeuralEnsemble/ephyviewer/milestones
 
 #. Create a branch called "release-X.X.X" using the real release number.
 
@@ -15,7 +15,7 @@ Releasing to PyPI
 
 #. Wait for all tests to pass:
 
-   https://travis-ci.com/jpgill86/neurotic
+   https://travis-ci.com/NeuralEnsemble/ephyviewer
 
 #. If tests are OK, do not merge yet, since you should first verify PyPI is happy with your changes. On your local machine, delete any old build directories::
 
@@ -62,11 +62,11 @@ Releasing to PyPI
 
 #. Create a GitHub release from the pushed tag containing the release notes:
 
-   https://github.com/jpgill86/neurotic/tags
+   https://github.com/NeuralEnsemble/ephyviewer/tags
 
 #. Close the milestone and create a new one for the next minor release:
 
-   https://github.com/jpgill86/neurotic/milestones
+   https://github.com/NeuralEnsemble/ephyviewer/milestones
 
 Rebuilding for conda-forge
 --------------------------
@@ -108,7 +108,7 @@ Rebuilding for conda-forge
 Constructing installers
 -----------------------
 
-#. Update the `jpgill86/neurotic-constructor <https://github.com/jpgill86/neurotic-constructor>`__ recipe with the new version number, and any other required changes.
+#. Update the `NeuralEnsemble/ephyviewer-constructor <https://github.com/NeuralEnsemble/ephyviewer-constructor>`__ recipe with the new version number, and any other required changes.
 
 #. Build an installer for the current platform::
 
@@ -119,4 +119,4 @@ Constructing installers
 
 #. Upload the installer to the new GitHub release page:
 
-   https://github.com/jpgill86/neurotic/releases
+   https://github.com/NeuralEnsemble/ephyviewer/releases
