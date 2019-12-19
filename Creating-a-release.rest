@@ -79,7 +79,7 @@ Rebuilding for conda-forge
 
 #. Wait for all tests to pass:
 
-   https://dev.azure.com/conda-forge/feedstock-builds/_build?definitionId=8417&_a=summary
+   https://dev.azure.com/conda-forge/feedstock-builds/_build?definitionId=8410&_a=summary
 
 #. If tests are OK, merge the pull request.
 
