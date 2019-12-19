@@ -94,19 +94,3 @@ Rebuilding for conda-forge
    If this takes a very long time (many hours), you can post on Gitter to see if anyone is available to force the CDN's index to update:
 
    https://gitter.im/conda-forge/conda-forge.github.io
-
-Constructing installers
------------------------
-
-#. Update the `NeuralEnsemble/ephyviewer-constructor <https://github.com/NeuralEnsemble/ephyviewer-constructor>`__ recipe with the new version number, and any other required changes.
-
-#. Build an installer for the current platform::
-
-       cd ephyviewer-constructor
-       constructor
-
-#. Add the date to the installer (e.g., ``ephyviewer-1.2.0-2019.12.06-Windows-x86_64.exe``).
-
-#. Upload the installer to the new GitHub release page:
-
-   https://github.com/NeuralEnsemble/ephyviewer/releases
