@@ -46,7 +46,7 @@ Releasing to PyPI
 
    https://pypi.org/project/ephyviewer/
 
-#. In ``version.py``, increment the version number to the next minor release and append ".dev".
+#. In ``version.py``, increment the version number to the next patch release and append ".dev".
 
 #. Commit these changes directly to master with the message "After release" and push to GitHub.
 
