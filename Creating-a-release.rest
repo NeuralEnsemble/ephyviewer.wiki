@@ -58,7 +58,7 @@ Releasing to PyPI
 
    https://github.com/NeuralEnsemble/ephyviewer/milestones
 
-Rebuilding for conda-forge
+Building for conda-forge
 --------------------------
 
 #. In your fork of `conda-forge/ephyviewer-feedstock <https://github.com/conda-forge/ephyviewer-feedstock>`__, create a branch called "build-X.X.X" using the real release number.
