@@ -54,7 +54,7 @@ Releasing to PyPI
 
    https://github.com/NeuralEnsemble/ephyviewer/tags
 
-#. Close the milestone and create a new one for the next minor release:
+#. Close the milestone and create a new one for the next patch release:
 
    https://github.com/NeuralEnsemble/ephyviewer/milestones
 
