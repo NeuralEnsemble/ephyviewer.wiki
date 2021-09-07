@@ -13,6 +13,8 @@ Releasing to PyPI
 
 #. Commit these changes to the branch with the message "Prepare release X.X.X", push the branch to GitHub, and open a pull request.
 
+#. **NEW**: Try publishing to PyPI's test server `using GitHub Actions <https://github.com/NeuralEnsemble/ephyviewer/actions/workflows/publish-to-test-pypi.yml>`_ instead of following the manual steps below?
+
 #. Do not merge yet, since you should first verify PyPI is happy with your changes. On your local machine, delete any old build directories::
 
        cd ephyviewer
@@ -41,6 +43,8 @@ Releasing to PyPI
 #. Mark the new release as an active version on Read the Docs so that an archive of the docs for the current version is available in the future even after later releases (this may be done automatically):
 
    https://readthedocs.org/projects/ephyviewer/versions/
+
+#. **NEW**: Try publishing to PyPI's official server `using GitHub Actions <https://github.com/NeuralEnsemble/ephyviewer/actions/workflows/publish-to-pypi.yml>`_ instead of following the manual steps below?
 
 #. If all is well, upload to the official PyPI server **(THIS CANNOT BE UNDONE OR OVERWRITTEN)**::
 
