@@ -13,26 +13,7 @@ Releasing to PyPI
 
 #. Commit these changes to the branch with the message "Prepare release X.X.X", push the branch to GitHub, and open a pull request.
 
-#. **NEW**: Try publishing to PyPI's test server `using GitHub Actions <https://github.com/NeuralEnsemble/ephyviewer/actions/workflows/publish-to-test-pypi.yml>`_ instead of following the manual steps below?
-
-#. Do not merge yet, since you should first verify PyPI is happy with your changes. On your local machine, delete any old build directories::
-
-       cd ephyviewer
-       rm -rf build dist ephyviewer.egg-info
-
-#. Build for distribution::
-
-       python setup.py sdist bdist_wheel
-
-#. Upload the build artifacts to PyPI's test server::
-
-       twine upload --repository-url https://test.pypi.org/legacy/ dist/*
-
-#. Verify the test release looks OK:
-
-   https://test.pypi.org/project/ephyviewer/
-
-#. If PyPI is OK, merge the pull request **with commit name "Release X.X.X"**.
+#. After all tests pass, merge the pull request **with commit name "Release X.X.X"**.
 
 #. Verify that the new release notes built correctly:
 
@@ -44,11 +25,17 @@ Releasing to PyPI
 
    https://readthedocs.org/projects/ephyviewer/versions/
 
-#. **NEW**: Try publishing to PyPI's official server `using GitHub Actions <https://github.com/NeuralEnsemble/ephyviewer/actions/workflows/publish-to-pypi.yml>`_ instead of following the manual steps below?
+#. Before publishing the package to the official PyPI server, first publish it to the test server by manually running the "Publish to TestPyPI" workflow in GitHub Actions, using the new tag as input:
 
-#. If all is well, upload to the official PyPI server **(THIS CANNOT BE UNDONE OR OVERWRITTEN)**::
+   https://github.com/NeuralEnsemble/ephyviewer/actions/workflows/publish-to-test-pypi.yml
 
-       twine upload dist/*
+#. Verify the test release looks OK:
+
+   https://test.pypi.org/project/ephyviewer/
+
+#. If all is well, publish to the official PyPI server by manually running the "Publish to PyPI" workflow in GitHub Actions, using the new tag as input **(THIS CANNOT BE UNDONE OR OVERWRITTEN)**::
+
+   https://github.com/NeuralEnsemble/ephyviewer/actions/workflows/publish-to-pypi.yml
 
 #. Verify the official release looks OK:
 
@@ -56,7 +43,7 @@ Releasing to PyPI
 
 #. In ``version.py``, increment the version number to the next patch release and append ".dev".
 
-#. Commit these changes directly to master with the message "After release" and push to GitHub.
+#. Commit this change directly to master with the message "After release" and push to GitHub.
 
 #. Create a GitHub release from the pushed tag containing the release notes:
 
